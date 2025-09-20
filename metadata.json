@@ -1,0 +1,52 @@
+[
+    {
+        "name": "Cybernetic Garuda Dawn",
+        "description": "Forged in circuits and bathed in neon rain, Garuda V1 ascends. Its metallic wings cut through the digital twilight, a symbol of rebellion in the coded sky.",
+        "token_id": 1
+    },
+    {
+        "name": "Neon Garuda Reborn",
+        "description": "Forged in the electric storm of Neo-Jakarta, Garuda V2 rises. Chrome feathers catch the flickering neon glow, a digital deity patrolling the digital skies.",
+        "token_id": 2
+    },
+    {
+        "name": "Rhino Cyberpunk Rampage",
+        "description": "Chrome hide, roaring defiance. A concrete jungle thunder, digitized spirit untamed.",
+        "token_id": 3
+    },
+    {
+        "name": "Rhino v2: Chrome Tusk",
+        "description": "Forged in the neon-slick streets, Rhino v2 charges through the digital night. Cybernetic armor reflects the fractured city lights, a testament to primal strength reborn in code.",
+        "token_id": 4
+    },
+    {
+        "name": "Neon Jungle Cat",
+        "description": "Cybernetic spots gleam under the neon rain, a hunter adapted to the chrome jungle. The Leopard Cat whispers secrets in binary code.",
+        "token_id": 5
+    },
+    {
+        "name": "Nocturnal Neon Lynx",
+        "description": "Jejak kaki bercahaya membelah lorong-lorong kota, siluet kucing hutan berkedip dalam neon yang tak henti-hentinya. Predator hibrida, lahir di bayangan digital, berburu impian yang hilang.",
+        "token_id": 6
+    },
+    {
+        "name": "Nocturnal Neon Gaze",
+        "description": "Cybernetic feathers shimmer under the city's acid rain. It hunts forgotten algorithms in the electric dark, a sentinel of the data streams.",
+        "token_id": 7
+    },
+    {
+        "name": "Nocturnal Neon Watcher",
+        "description": "Forged in the heart of the metropolis, Owl v2 scans the cyber-sky. Binary whispers and electric dreams fuel its silent flight through the neon night.",
+        "token_id": 8
+    },
+    {
+        "name": "Nocturnal Cyber-Strix",
+        "description": "Burung hantu mekanik ini melayang melalui jalan-jalan yang diterangi neon, mata binernya memindai bayang-bayang untuk target yang tersembunyi. Bulunya berkedip dengan lampu neon, sebuah himne hening untuk malam yang didigitalkan.",
+        "token_id": 9
+    },
+    {
+        "name": "Nocturnal Circuit Lurker",
+        "description": "Dalam bayangan neon-drench, kukang ini beroperasi, mata yang memancarkan intensitas digital. Sebuah bisikan dari hutan masa lalu di koridor cyberpunk.",
+        "token_id": 10
+    }
+]
